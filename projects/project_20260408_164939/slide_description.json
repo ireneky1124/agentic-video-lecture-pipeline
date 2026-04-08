@@ -1,0 +1,96 @@
+{
+  "source_pdf": "Lecture_17_AI_screenplays.pdf",
+  "slide_count": 18,
+  "slides": [
+    {
+      "slide_index": 1,
+      "image_filename": "slide_001.png",
+      "description": "The slide is titled \"AI Screenplays\" and features an animated scene set in an office with a view of the Hollywood sign. The room contains various awards, including what appear to be Oscars and an Emmy, a desk with a nameplate labeled \"Cartman,\" and a character standing next to a robot labeled \"AWESOM-O.\" A framed picture on the wall reads \"AWESOM-O LAME\" with \"LAME\" stamped over it. The setting includes a globe, a fish tank with an alien figure, and a safe, suggesting a humorous or satirical take on Hollywood and AI."
+    },
+    {
+      "slide_index": 2,
+      "image_filename": "slide_002.png",
+      "description": "The current slide, titled \"Generating Long Documents,\" builds on the theme of AI in screenwriting introduced in the previous slide. It outlines the capability of AI to create long, coherent text documents, including books, reports, and screenplays. The slide emphasizes that the session will focus on developing an \"agentic flow\" to generate screenplays for movies, suggesting a practical approach to AI-driven content creation. It also notes that this flow architecture can be generalized to other types of long text documents, indicating a broader application beyond just screenplays. This connects to the humorous or satirical take on AI's role in Hollywood depicted earlier."
+    },
+    {
+      "slide_index": 3,
+      "image_filename": "slide_003.png",
+      "description": "The current slide, titled \"Challenge: 'One-Shot' Long-Form,\" addresses the difficulties AI faces in generating long, coherent documents in a single attempt. It highlights the issue of maintaining coherence across an entire document, contrasting AI's ability to write small parts effectively with its struggle to sustain a global narrative. The slide points out that AI can become \"lost in the middle\" and experience \"context drift,\" where it may hallucinate or lose focus deep into the document. This builds on the previous discussion about AI's role in screenwriting, emphasizing the practical challenges in achieving an \"agentic flow\" for coherent screenplay generation and broader long-form content creation."
+    },
+    {
+      "slide_index": 4,
+      "image_filename": "slide_004.png",
+      "description": "The current slide, titled \"Movie Screenplays,\" delves into the specific elements AI must capture to effectively generate screenplays, building on the previous discussions about AI's role and challenges in long-form content creation. It outlines the key components of a screenplay, including story shape, the goals of sequences, and scene action and dialogue. Additionally, it highlights the hierarchical structure of a screenplay, breaking it down into premise, story arc, sequences, and scenes, each providing increasing levels of detail. This slide emphasizes the complexity of screenplay writing and the necessity for AI to understand and replicate these intricate structures to maintain coherence and narrative flow, addressing the earlier mentioned challenges of \"one-shot\" long-form generation."
+    },
+    {
+      "slide_index": 5,
+      "image_filename": "slide_005.png",
+      "description": "The current slide, titled \"Screenplay Flow,\" visually represents the hierarchical structure necessary for AI to generate coherent screenplays, building on the previous slide's breakdown of screenplay components. It illustrates a flowchart with four key stages: Premise, Arc, Sequences, and Scenes, each associated with a JSON file (premise.json, arc.json, sequence.json, scenes.json). This flowchart emphasizes the structured approach required for AI to maintain coherence and narrative flow, addressing the challenges of \"one-shot\" long-form generation discussed earlier. By defining each stage in the screenplay development process, the slide highlights how AI can systematically capture and replicate the intricate elements of screenwriting to overcome issues like \"context drift\" and maintain a global narrative."
+    },
+    {
+      "slide_index": 6,
+      "image_filename": "slide_006.png",
+      "description": "The current slide, titled \"Premise Agent,\" introduces a chat agent designed to assist in developing the foundational elements of a movie screenplay. It builds on the previous slides' focus on AI-driven screenplay generation by detailing how this agent helps define the title, logline, characters, genre, and central conflict, akin to an executive summary. The slide emphasizes the agent's role in brainstorming plot ideas when the user is stuck, highlighting its interactive nature. It notes that the process can take a few minutes to specify all major elements, even with a general movie concept. The outcome of this interaction is the creation of a \"premise.json\" file, aligning with the structured screenplay flow outlined earlier, which includes stages like Premise, Arc, Sequences, and Scenes. This slide underscores the initial step in the hierarchical screenplay generation process, focusing on establishing a coherent premise."
+    },
+    {
+      "slide_index": 7,
+      "image_filename": "slide_007.png",
+      "description": "The current slide, titled \"Premise.json,\" visually represents a JSON file that encapsulates the foundational elements of a screenplay, building on the previous slide's introduction of the \"Premise Agent.\" It includes details such as the project ID, title \"Shadow of the Dark World,\" and a placeholder for writers. The logline describes a fantasy adventure involving a character named Link on a quest to rescue Princess Zelda. The genres listed are fantasy, action, and adventure, with themes like \"hero's journey\" and \"good versus evil.\" This slide exemplifies the initial step in the structured screenplay generation process, illustrating how AI can define a coherent premise, aligning with the hierarchical flow of screenplay development discussed earlier."
+    },
+    {
+      "slide_index": 8,
+      "image_filename": "slide_008.png",
+      "description": "The current slide, titled \"Premise.json,\" continues to illustrate the foundational elements of a screenplay as captured in a JSON file, building on the previous slide's introduction of the \"Premise Agent.\" It details the central conflict, which involves Link's urgent quest to prevent the sorcerer Aghanim from sacrificing Princess Zelda and other maidens, a ritual that threatens to unleash the evil Ganon. The setting is described as a high fantasy era with contemporary character elements, featuring locations like Hyrule Castle and the Dark World. The protagonist, Link, is characterized as an unassuming hero destined to wield the Master Sword, with a goal to save Zelda and thwart the antagonists. This slide exemplifies the detailed breakdown of screenplay elements necessary for AI to generate a coherent narrative, aligning with the structured screenplay flow and hierarchical development process discussed in earlier slides."
+    },
+    {
+      "slide_index": 9,
+      "image_filename": "slide_009.png",
+      "description": "The current slide, titled \"Premise.json,\" further elaborates on the foundational elements of the screenplay, continuing from the previous slides' focus on developing a coherent premise. It presents a JSON file detailing key characters and their roles within the story. The protagonist, Link, is described as an \"unassuming hero\" with the goal of saving Princess Zelda and preventing Aghanim and Ganon from destroying Hyrule. The key antagonist, Aghanim, is characterized as an \"evil sorcerer\" aiming to open a portal to the Dark World. The key ally, Sahasrahla, is a \"village elder\" who guides Link. The stakes are defined as the \"total conquest of the Light World\" by Ganon, highlighting the narrative's high stakes. This slide exemplifies the detailed character and plot elements necessary for AI to generate a coherent narrative, aligning with the structured screenplay flow and hierarchical development process discussed earlier."
+    },
+    {
+      "slide_index": 10,
+      "image_filename": "slide_010.png",
+      "description": "The current slide, titled \"Arc Agent,\" introduces a chat agent designed to assist in developing the story arc of a movie screenplay. Building on the previous slides' focus on AI-driven screenplay generation, this agent uses the \"premise.json\" file as input to provide context for the story arc. It emphasizes that the arc consists of multiple acts, and users interact with the agent to outline what happens in each act, drafting them one at a time. The outcome of this process is the creation of an \"arc.json\" file, aligning with the structured screenplay flow outlined earlier. This step builds on the foundational elements established in the premise and advances the hierarchical screenplay development process."
+    },
+    {
+      "slide_index": 11,
+      "image_filename": "slide_011.png",
+      "description": "The current slide, titled \"Arc.json,\" presents a JSON file detailing the third act of a screenplay, building on the previous slide's introduction of the \"Arc Agent.\" This act, labeled \"Battle Aghanim and the Dark World,\" is described as encompassing the climax and a major cliffhanger, spanning approximately 20-30 pages of a 120-page screenplay. The \"dramatic_question\" asks if Link can defeat Aghanim, save Zelda, and prevent Ganon from conquering their world. The \"summary\" outlines key plot points, including Link finding the Master Sword, battling Aghanim, and being banished to the Dark World. The \"must_hit_beats\" list provides detailed narrative beats, such as Link's confrontation with Aghanim and the guidance he receives from Sahasrahla. This slide exemplifies the structured approach to developing a story arc, aligning with the hierarchical screenplay flow and building on the foundational elements captured in the \"premise.json\" file."
+    },
+    {
+      "slide_index": 12,
+      "image_filename": "slide_012.png",
+      "description": "The current slide, titled \"Sequence Agent,\" introduces an automated agent responsible for writing the sequences of a movie for each act. Building on the previous slides' focus on AI-driven screenplay generation, this agent uses the \"premise.json\" and \"arc.json\" files to provide a global view of the movie, alongside previously generated sequences for local context. The slide outlines primary sequence elements, including the narrative goal, key locations, and the exit beat, which determines how the sequence transitions to the next. The output of this process is a \"sequence.json\" file, further developing the structured screenplay flow and hierarchical process discussed in earlier slides."
+    },
+    {
+      "slide_index": 13,
+      "image_filename": "slide_013.png",
+      "description": "The current slide, titled \"Sequence.json,\" presents a JSON file detailing a sequence within the screenplay, building on the previous slide's introduction of the \"Sequence Agent.\" This file is part of the structured screenplay generation process, utilizing the \"premise.json\" and \"arc.json\" files for context. The sequence, identified as \"SEQ1\" and titled \"Zelda's Urgent Plea,\" belongs to Act 1. Its goal is to establish Link's call to adventure by motivating him to save his uncle and Zelda, equipping him for the journey ahead. The emotional tone is described as urgent, sorrowful, and determined. Key locations include Link's Home and Hyrule Castle's outer walls. The exit beat indicates Link's preparation to infiltrate Hyrule Castle, aligning with the narrative flow and hierarchical development process discussed in earlier slides."
+    },
+    {
+      "slide_index": 14,
+      "image_filename": "slide_014.png",
+      "description": "The current slide, titled \"Scene Agent,\" introduces an automated agent responsible for writing the scenes of a movie for each sequence. Building on the previous slides' focus on AI-driven screenplay generation, this agent uses inputs such as \"premise.json,\" \"arc.json,\" and \"sequence.json\" to provide a global view of the movie. It also considers all scenes generated so far in the current and previous sequences to give local context for what should happen next. The primary scene elements include the \"slug line,\" which specifies the location of the scene, and \"blocks,\" which detail the series of actions and dialogues. The agent ultimately creates a \"scenes.json\" file, further advancing the structured screenplay flow and hierarchical development process discussed earlier."
+    },
+    {
+      "slide_index": 15,
+      "image_filename": "slide_015.png",
+      "description": "The current slide, titled \"Scenes.json,\" presents a JSON file detailing a specific scene within the screenplay, building on the previous slide's introduction of the \"Scene Agent.\" This file is part of the structured screenplay generation process, utilizing inputs from \"premise.json,\" \"arc.json,\" and \"sequence.json\" to provide a comprehensive view of the movie. The scene, identified as \"S0001\" and part of the sequence \"SEQ1,\" is set at \"INT. LINK'S HOME - NIGHT.\" It includes a series of action and dialogue blocks, beginning with a description of Link sleeping peacefully, followed by a mysterious whisper that jolts him awake. The dialogue features a voiceover from Zelda, pleading for help. This scene exemplifies the detailed narrative construction necessary for AI to generate coherent screenplay elements, aligning with the hierarchical development process discussed in earlier slides."
+    },
+    {
+      "slide_index": 16,
+      "image_filename": "slide_016.png",
+      "description": "The current slide, titled \"Enhancement Agents,\" introduces the concept of using specialized agents to refine and improve the intermediate outputs in the AI-driven screenplay generation process. Building on the structured flow of \"premise.json,\" \"arc.json,\" \"sequence.json,\" and \"scenes.json\" files discussed in previous slides, this slide emphasizes the role of enhancement agents in optimizing these components. It suggests that these agents can help write better sequences or scenes, clean up the premise, and make the story arc more creative. The slide includes a diagram showing the enhancement agents interacting with each stage of the screenplay development process, highlighting their role in improving the overall agentic flow and addressing challenges such as coherence and creativity in AI-generated content."
+    },
+    {
+      "slide_index": 17,
+      "image_filename": "slide_017.png",
+      "description": "The current slide, titled \"Generalizing to Other Documents,\" illustrates how the hierarchical flow used in AI-driven screenplay generation can be adapted to other long text documents. It builds on the structured process involving \"premise.json,\" \"arc.json,\" \"sequence.json,\" and \"scenes.json\" files discussed in previous slides. The slide presents a table that aligns screenplay components with equivalent elements in different document types, such as books, podcasts, songs, lectures, and business plans. For instance, a book's premise corresponds to a screenplay's premise, while chapters align with sequences. This demonstrates the versatility of the agentic flow architecture, suggesting its broader applicability beyond screenplays. The inclusion of artist renderings visually supports this concept, emphasizing the potential for creative adaptation across various content forms."
+    },
+    {
+      "slide_index": 18,
+      "image_filename": "slide_018.png",
+      "description": "The current slide, titled \"Coding Session,\" outlines practical steps for utilizing the AI system Awesome-O in screenplay generation. Building on previous discussions about the structured flow of \"premise.json,\" \"arc.json,\" \"sequence.json,\" and \"scenes.json\" files, the slide emphasizes three key activities: writing a short screenplay using Awesome-O, incorporating enhancement agents into the agentic flow, and modifying Awesome-O for different document types. The visual at the bottom reinforces the structured process, depicting the flow from Premise to Arc, Sequences, and Scenes, each associated with a JSON file. This slide ties together the previous concepts by focusing on hands-on application and adaptability of the AI-driven system to various content forms."
+    }
+  ]
+}
