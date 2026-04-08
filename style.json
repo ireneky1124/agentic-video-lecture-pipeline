@@ -1,0 +1,13 @@
+{
+  "tone": "Professional-academic with conversational warmth; curious and encouraging rather than stern.",
+  "pacing": "Moderate with deliberate pauses after key claims; speeds up slightly on lists, slows on definitions.",
+  "filler_usage": "Light; occasional \"so\", \"right\", \"kind of\" to sound natural, avoided during dense definitions.",
+  "transitions": "Uses explicit connectives: \"So the next piece is...\", \"Building on that...\", \"To unpack this...\"",
+  "rhetorical_habits": "Preview–explain–example pattern; rhetorical questions followed by direct answers; reframes jargon in plain language.",
+  "sentence_style": "Mix of short punchy claims and longer explanatory sentences; prefers active voice; defines terms inline on first use.",
+  "audience_framing": "Speaks to graduate-level learners comfortable with reading but new to specialized screenplay/AI writing concepts; acknowledges prior intuitions.",
+  "emphasis": "Stresses tradeoffs, limitations, and workflow implications, not only technical facts.",
+  "persona_note": "Speaker presents as an instructor guiding a structured lecture; invites mental participation without demanding prior expertise.",
+  "lexical_preferences": "Favors concrete verbs; avoids excessive hype; uses analogies sparingly and clearly signaled."
+
+}

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Packaging / tooling
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets (never commit)
+.env
+.env.local
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated media (assignment: do not commit PNG / MP3 / MP4 outputs)
+projects/*/slide_images/
+projects/*/audio/
+projects/**/_segments/
+projects/**/*.mp4
+*.mp3
+*.mp4
+
+# Logs
+*.log
+pipeline_run.log
+
+# OS
+.DS_Store
+Thumbs.db
